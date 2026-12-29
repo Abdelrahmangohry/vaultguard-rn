@@ -24,8 +24,10 @@ DerivedData
 
 # Android
 android/.gradle/
+android/app/.cxx/
 android/app/build/
 android/build/
+.cxx/
 *.apk
 *.aab
 *.ap_

@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Deep obsidian/navy radial background -->
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#131D38" />
+      <stop offset="52%" stop-color="#0A1020" />
+      <stop offset="100%" stop-color="#070B14" />
+    </radialGradient>
+
+    <!-- Ambient indigo-to-cyan aura behind shield -->
+    <radialGradient id="auraIndigo" cx="35%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auraCyan" cx="68%" cy="66%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Primary indigo -> cyan stroke & accent gradient -->
+    <linearGradient id="brandGrad" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="42%" stop-color="#6366F1" />
+      <stop offset="76%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <!-- Shield dark metallic body fill -->
+    <linearGradient id="shieldFill" x1="20%" y1="10%" x2="80%" y2="95%">
+      <stop offset="0%" stop-color="#15203D" />
+      <stop offset="48%" stop-color="#0C1326" />
+      <stop offset="100%" stop-color="#070C18" />
+    </linearGradient>
+
+    <!-- Inner shield bevel highlight -->
+    <linearGradient id="innerRim" x1="18%" y1="8%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.42" />
+    </linearGradient>
+
+    <!-- Faceted V left wing (deeper indigo-violet to electric blue) -->
+    <linearGradient id="vLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5B4FC" />
+      <stop offset="45%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+
+    <!-- Faceted V right wing (bright sky to luminous cyan) -->
+    <linearGradient id="vRightGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Keyhole core highlight -->
+    <linearGradient id="coreGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="55%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+
+    <!-- Soft glow for outer shield -->
+    <filter id="shieldGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Crisp subtle glow for emblem -->
+    <filter id="emblemGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed dark obsidian backdrop -->
+  <rect width="512" height="512" fill="url(#bgGrad)" />
+  <rect width="512" height="512" fill="url(#auraIndigo)" />
+  <rect width="512" height="512" fill="url(#auraCyan)" />
+
+  <!-- Subtle precision vault security rings -->
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#6366F1" stroke-opacity="0.10" stroke-width="1.5" />
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#22D3EE" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 10" />
+
+  <!-- Outer Geometric Security Shield (safe-zone padded for both square & circle masks) -->
+  <g filter="url(#shieldGlow)">
+    <path
+      d="M256 76
+         L392 124
+         C400 127 405 134 405 143
+         V244
+         C405 333 343 402 263 434
+         C258.5 436 253.5 436 249 434
+         C169 402 107 333 107 244
+         V143
+         C107 134 112 127 120 124
+         Z"
+      fill="url(#shieldFill)"
+      stroke="url(#brandGrad)"
+      stroke-width="11"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Inner Machined Shield Chamfer -->
+  <path
+    d="M256 100
+       L374 142
+       C379 144 382 148 382 154
+       V242
+       C382 318 328 378 259 407
+       C257 408 255 408 253 407
+       C184 378 130 318 130 242
+       V154
+       C130 148 133 144 138 142
+       Z"
+    fill="none"
+    stroke="url(#innerRim)"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Top subtle crest notch -->
+  <path
+    d="M226 118 L256 107 L286 118"
+    fill="none"
+    stroke="#67E8F9"
+    stroke-opacity="0.55"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Stylized Geometric 'V' + Vault Keyhole Emblem -->
+  <g filter="url(#emblemGlow)">
+    <!-- Left faceted wing of V -->
+    <polygon
+      points="162,174 202,174 256,312 256,368"
+      fill="url(#vLeftGrad)"
+    />
+    <!-- Right faceted wing of V -->
+    <polygon
+      points="350,174 310,174 256,312 256,368"
+      fill="url(#vRightGrad)"
+    />
+    <!-- Crisp center spine highlight -->
+    <line
+      x1="256"
+      y1="312"
+      x2="256"
+      y2="366"
+      stroke="#E0F2FE"
+      stroke-opacity="0.55"
+      stroke-width="2"
+    />
+
+    <!-- Vault Keyhole Emblem nested cleanly inside the V crown -->
+    <circle
+      cx="256"
+      cy="202"
+      r="22"
+      fill="url(#coreGrad)"
+    />
+    <path
+      d="M247 216 L265 216 L270 254 C270.4 257.5 267.6 260.5 264 260.5 L248 260.5 C244.4 260.5 241.6 257.5 242 254 Z"
+      fill="url(#coreGrad)"
+    />
+    <!-- Inner dark obsidian precision lock pupil -->
+    <circle
+      cx="256"
+      cy="202"
+      r="8.5"
+      fill="#080D1B"
+    />
+  </g>
+</svg>
