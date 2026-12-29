@@ -48,9 +48,9 @@ export const CardsScreen: React.FC = () => {
                   </Text>
                   <Switch
                     value={card.contactlessEnabled}
-                    onValueChange={() =>
-                      dispatch(toggleCardChannel({ cardId: card.id, channel: 'contactless' }))
-                    }
+                    onValueChange={() => {
+                      dispatch(toggleCardChannel({ cardId: card.id, channel: 'contactless' }));
+                    }}
                     trackColor={{ false: palette.border, true: palette.accent }}
                   />
                 </View>
@@ -61,9 +61,9 @@ export const CardsScreen: React.FC = () => {
                   </Text>
                   <Switch
                     value={card.onlinePaymentsEnabled}
-                    onValueChange={() =>
-                      dispatch(toggleCardChannel({ cardId: card.id, channel: 'online' }))
-                    }
+                    onValueChange={() => {
+                      dispatch(toggleCardChannel({ cardId: card.id, channel: 'online' }));
+                    }}
                     trackColor={{ false: palette.border, true: palette.accent }}
                   />
                 </View>

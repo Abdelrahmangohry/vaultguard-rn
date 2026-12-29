@@ -54,7 +54,8 @@ export interface SecurityProbeAdapter {
  * custom JSI/TurboModule IntegrityBridge, Play Integrity, or App Attest) through this interface.
  */
 export function createDefaultSecurityProbeAdapter(): SecurityProbeAdapter {
-  const isDev = typeof __DEV__ !== 'undefined' ? Boolean(__DEV__) : process.env.NODE_ENV !== 'production';
+  const nodeEnv = (globalThis as { process?: { env?: { NODE_ENV?: string } } }).process?.env?.NODE_ENV;
+  const isDev = typeof __DEV__ !== 'undefined' ? Boolean(__DEV__) : nodeEnv !== 'production';
 
   const detectPlatform = (): 'android' | 'ios' | 'other' => {
     try {

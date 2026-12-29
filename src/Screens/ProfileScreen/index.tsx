@@ -77,7 +77,9 @@ export const ProfileScreen: React.FC = () => {
           </Text>
           <Switch
             value={user?.biometricEnabled ?? true}
-            onValueChange={() => dispatch(toggleBiometricPreference())}
+            onValueChange={() => {
+              dispatch(toggleBiometricPreference());
+            }}
             trackColor={{ false: palette.border, true: palette.accent }}
           />
         </View>
@@ -88,7 +90,9 @@ export const ProfileScreen: React.FC = () => {
           </Text>
           <Switch
             value={user?.twoFactorEnabled ?? true}
-            onValueChange={() => dispatch(toggleTwoFactorPreference())}
+            onValueChange={() => {
+              dispatch(toggleTwoFactorPreference());
+            }}
             trackColor={{ false: palette.border, true: palette.accent }}
           />
         </View>

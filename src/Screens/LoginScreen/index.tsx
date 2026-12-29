@@ -20,7 +20,7 @@ export const LoginScreen: React.FC = () => {
   const t = getTranslations(locale);
 
   const [email, setEmail] = useState('abdelrahman@3adigital.dev');
-  const [pin, setPin] = useState(APP_CONFIG.DEMO_PIN);
+  const [pin, setPin] = useState<string>(APP_CONFIG.DEMO_PIN);
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 

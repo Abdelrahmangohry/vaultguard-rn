@@ -17,7 +17,7 @@ export interface TransferDispatchResponse {
  */
 export const ApiMutations = {
   async authenticateWithPin(email: string, pin: string): Promise<AuthSessionResponse> {
-    await new Promise(resolve => setTimeout(resolve, 250));
+    await new Promise<void>(resolve => setTimeout(() => resolve(), 250));
 
     const trimmedEmail = email.trim();
     const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail);
@@ -38,7 +38,7 @@ export const ApiMutations = {
   },
 
   async dispatchEncryptedTransfer(draft: TransferDraft): Promise<TransferDispatchResponse> {
-    await new Promise(resolve => setTimeout(resolve, 300));
+    await new Promise<void>(resolve => setTimeout(() => resolve(), 300));
 
     if (!draft.recipientName.trim() || !draft.recipientHandle.trim()) {
       throw new Error('INVALID_RECIPIENT');
