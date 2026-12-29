@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="50%" stop-color="#0B1325"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="fglow1" cx="0.78" cy="0.22" r="0.45">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fglow2" cx="0.2" cy="0.78" r="0.45">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="visaCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="fshadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#fbg)"/>
+  <rect width="1200" height="720" fill="url(#fglow1)"/>
+  <rect width="1200" height="720" fill="url(#fglow2)"/>
+
+  <!-- Header Badge -->
+  <rect x="48" y="34" width="225" height="34" rx="17" fill="#111A30" stroke="#334155"/>
+  <circle cx="68" cy="51" r="5" fill="#10B981"/>
+  <text x="84" y="56" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">3A DIGITAL • VAULTPAY PRO</text>
+  <text x="1152" y="56" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">FINTECH • CHARTS • BIOMETRICS</text>
+
+  <!-- ==================== PHONE 1: WALLET DASHBOARD (LEFT) ==================== -->
+  <g transform="translate(88, 108)" filter="url(#fshadow)">
+    <rect width="290" height="556" rx="38" fill="#0B1120" stroke="#25324B" stroke-width="4"/>
+    <rect x="96" y="14" width="98" height="20" rx="10" fill="#020617"/>
+    <text x="24" y="54" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">9:41</text>
+    <text x="266" y="54" text-anchor="end" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">5G  100%</text>
+
+    <text x="22" y="84" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Total Balance</text>
+    <text x="22" y="112" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="25" font-weight="800">$24,850.00</text>
+    <rect x="206" y="86" width="62" height="24" rx="12" fill="#10B981" fill-opacity="0.18"/>
+    <text x="237" y="102" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">+12.4%</text>
+
+    <!-- Virtual Visa Card -->
+    <rect x="22" y="130" width="246" height="148" rx="20" fill="url(#visaCard)"/>
+    <circle cx="242" cy="158" r="54" fill="#FFFFFF" fill-opacity="0.08"/>
+    <circle cx="212" cy="242" r="44" fill="#020617" fill-opacity="0.12"/>
+    <text x="40" y="158" fill="#E0E7FF" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">3A VAULTPAY</text>
+    <text x="250" y="158" text-anchor="end" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800">VISA</text>
+    <!-- EMV Chip -->
+    <rect x="40" y="176" width="32" height="24" rx="5" fill="#FDE68A" fill-opacity="0.88"/>
+    <line x1="40" y1="188" x2="72" y2="188" stroke="#92400E" stroke-opacity="0.45"/>
+    <line x1="56" y1="176" x2="56" y2="200" stroke="#92400E" stroke-opacity="0.45"/>
+    <text x="40" y="228" fill="#FFFFFF" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2">4532  ••••  ••••  4829</text>
+    <text x="40" y="258" fill="#E0E7FF" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">ABDELRAHMAN A.</text>
+    <text x="250" y="258" text-anchor="end" fill="#E0E7FF" font-family="Consolas, monospace" font-size="11">09/29</text>
+
+    <!-- Quick Actions -->
+    <g transform="translate(22, 294)">
+      <rect width="74" height="58" rx="14" fill="#151F36"/>
+      <text x="37" y="28" text-anchor="middle" fill="#22D3EE" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">↑</text>
+      <text x="37" y="46" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Send</text>
+
+      <rect x="86" width="74" height="58" rx="14" fill="#151F36"/>
+      <text x="123" y="28" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">↓</text>
+      <text x="123" y="46" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Receive</text>
+
+      <rect x="172" width="74" height="58" rx="14" fill="#151F36"/>
+      <text x="209" y="28" text-anchor="middle" fill="#A5B4FC" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="800">⊞</text>
+      <text x="209" y="46" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Cards</text>
+    </g>
+
+    <!-- Recent Transactions -->
+    <text x="22" y="380" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">Recent Activity</text>
+    <rect x="22" y="394" width="246" height="46" rx="12" fill="#151F36"/>
+    <circle cx="44" cy="417" r="13" fill="#10B981" fill-opacity="0.18"/>
+    <text x="44" y="421" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800">S</text>
+    <text x="66" y="413" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Stripe Payout</text>
+    <text x="66" y="428" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="10">Today, 11:20 AM</text>
+    <text x="256" y="421" text-anchor="end" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800">+$1,850</text>
+
+    <rect x="22" y="448" width="246" height="46" rx="12" fill="#151F36"/>
+    <circle cx="44" cy="471" r="13" fill="#6366F1" fill-opacity="0.2"/>
+    <text x="44" y="475" text-anchor="middle" fill="#A5B4FC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800">A</text>
+    <text x="66" y="467" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Apple Cloud</text>
+    <text x="66" y="482" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="10">Yesterday</text>
+    <text x="256" y="475" text-anchor="end" fill="#FB7185" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="800">-$29.00</text>
+
+    <rect x="22" y="502" width="246" height="36" rx="14" fill="#111A30"/>
+    <circle cx="62" cy="520" r="4" fill="#22D3EE"/>
+    <circle cx="118" cy="520" r="4" fill="#64748B"/>
+    <circle cx="174" cy="520" r="4" fill="#64748B"/>
+    <circle cx="228" cy="520" r="4" fill="#64748B"/>
+  </g>
+
+  <!-- ==================== PHONE 2: ANALYTICS & CHARTS (CENTER HERO) ==================== -->
+  <g transform="translate(442, 74)" filter="url(#fshadow)">
+    <rect width="316" height="600" rx="42" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="4"/>
+    <rect x="104" y="14" width="108" height="22" rx="11" fill="#020617"/>
+    <text x="26" y="56" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">9:41</text>
+    <text x="290" y="56" text-anchor="end" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">5G  100%</text>
+
+    <text x="24" y="92" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="800">Analytics</text>
+    <rect x="208" y="72" width="84" height="28" rx="14" fill="#151F36" stroke="#334155"/>
+    <text x="250" y="90" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">This Month</text>
+
+    <!-- Income vs Expense Pills -->
+    <rect x="24" y="114" width="128" height="68" rx="16" fill="#151F36" stroke="#10B981" stroke-opacity="0.3"/>
+    <text x="38" y="138" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Income</text>
+    <text x="38" y="164" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="800">$8,420</text>
+
+    <rect x="164" y="114" width="128" height="68" rx="16" fill="#151F36" stroke="#6366F1" stroke-opacity="0.3"/>
+    <text x="178" y="138" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Expenses</text>
+    <text x="178" y="164" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="800">$3,180</text>
+
+    <!-- Curved Area Chart Card -->
+    <rect x="24" y="198" width="268" height="184" rx="20" fill="#121B31" stroke="#26334D"/>
+    <text x="40" y="224" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Cashflow Trend</text>
+    <rect x="184" y="208" width="92" height="24" rx="8" fill="#22D3EE" fill-opacity="0.16"/>
+    <text x="230" y="224" text-anchor="middle" fill="#22D3EE" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">$3,420 Peak</text>
+
+    <!-- Smooth Chart Curve -->
+    <path d="M40 342 C72 320, 92 276, 126 286 C158 296, 182 242, 214 252 C240 260, 256 270, 276 244 L276 356 L40 356 Z" fill="url(#chartFill)"/>
+    <path d="M40 342 C72 320, 92 276, 126 286 C158 296, 182 242, 214 252 C240 260, 256 270, 276 244" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="214" cy="252" r="6" fill="#0B1120" stroke="#22D3EE" stroke-width="3"/>
+    <text x="42" y="372" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="10">Mon</text>
+    <text x="100" y="372" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="10">Wed</text>
+    <text x="160" y="372" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="10">Fri</text>
+    <text x="220" y="372" fill="#22D3EE" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700">Sat</text>
+    <text x="262" y="372" fill="#64748B" font-family="Inter, Segoe UI, sans-serif" font-size="10">Sun</text>
+
+    <!-- Category Budgets -->
+    <text x="24" y="410" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">Spending Breakdown</text>
+
+    <!-- Category 1 -->
+    <rect x="24" y="424" width="268" height="48" rx="14" fill="#151F36"/>
+    <text x="40" y="445" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Tech &amp; Cloud</text>
+    <text x="276" y="445" text-anchor="end" fill="#22D3EE" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">$1,240</text>
+    <rect x="40" y="456" width="236" height="6" rx="3" fill="#0B1120"/>
+    <rect x="40" y="456" width="174" height="6" rx="3" fill="url(#btnGrad)"/>
+
+    <!-- Category 2 -->
+    <rect x="24" y="482" width="268" height="48" rx="14" fill="#151F36"/>
+    <text x="40" y="503" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Travel &amp; Flights</text>
+    <text x="276" y="503" text-anchor="end" fill="#A5B4FC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">$980</text>
+    <rect x="40" y="514" width="236" height="6" rx="3" fill="#0B1120"/>
+    <rect x="40" y="514" width="128" height="6" rx="3" fill="#6366F1"/>
+
+    <!-- Category 3 -->
+    <rect x="24" y="540" width="268" height="44" rx="14" fill="#151F36"/>
+    <text x="40" y="566" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Savings Vault Goal</text>
+    <text x="276" y="566" text-anchor="end" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">84% Reached</text>
+  </g>
+
+  <!-- ==================== PHONE 3: INSTANT TRANSFER (RIGHT) ==================== -->
+  <g transform="translate(822, 108)" filter="url(#fshadow)">
+    <rect width="290" height="556" rx="38" fill="#0B1120" stroke="#25324B" stroke-width="4"/>
+    <rect x="96" y="14" width="98" height="20" rx="10" fill="#020617"/>
+    <text x="24" y="54" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">9:41</text>
+    <text x="266" y="54" text-anchor="end" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">5G  100%</text>
+
+    <text x="145" y="92" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="800">Send Money</text>
+
+    <!-- Contact Avatars -->
+    <g transform="translate(26, 114)">
+      <circle cx="24" cy="24" r="22" fill="#4F46E5" stroke="#22D3EE" stroke-width="2.5"/>
+      <text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">OM</text>
+      <text x="24" y="60" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700">Omar</text>
+
+      <circle cx="88" cy="24" r="22" fill="#0F766E"/>
+      <text x="88" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">SA</text>
+      <text x="88" y="60" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="10">Sara</text>
+
+      <circle cx="152" cy="24" r="22" fill="#334155"/>
+      <text x="152" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">KH</text>
+      <text x="152" y="60" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="10">Khaled</text>
+
+      <circle cx="216" cy="24" r="22" fill="#1E293B" stroke="#475569" stroke-dasharray="3 2"/>
+      <text x="216" y="29" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="16">+</text>
+      <text x="216" y="60" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="10">New</text>
+    </g>
+
+    <!-- Amount Display -->
+    <rect x="22" y="196" width="246" height="94" rx="20" fill="#151F36" stroke="#26334D"/>
+    <text x="145" y="220" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="11">Transfer Amount (USD)</text>
+    <text x="145" y="264" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="36" font-weight="800">$450.00</text>
+    <text x="145" y="282" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600">Zero fee • Instant arrival</text>
+
+    <!-- Mini Keypad -->
+    <g fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="64" y="336">1</text><text x="145" y="336">2</text><text x="226" y="336">3</text>
+      <text x="64" y="380">4</text><text x="145" y="380">5</text><text x="226" y="380">6</text>
+      <text x="64" y="424">7</text><text x="145" y="424">8</text><text x="226" y="424">9</text>
+      <text x="64" y="466">.</text><text x="145" y="466">0</text><text x="226" y="466" fill="#94A3B8">⌫</text>
+    </g>
+
+    <!-- Send CTA -->
+    <rect x="22" y="488" width="246" height="46" rx="14" fill="url(#btnGrad)"/>
+    <text x="145" y="516" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800">Send $450.00 Now →</text>
+  </g>
+</svg>
